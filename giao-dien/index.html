@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sản phẩm - Tiệm Bánh Kẹo</title>
+  <link rel="stylesheet" href="/kieu-dang.css">
+</head>
+<body>
+  <header>
+    <div class="khung">
+      <a class="ten" href="/">🍬 Tiệm Bánh Kẹo</a>
+      <a href="/">Sản phẩm</a>
+      <a href="/gio-hang">Giỏ hàng (<span id="soLuong">0</span>)</a>
+      <a href="/tra-cuu">Tra cứu đơn</a>
+      <a href="/quan-ly">Quản lý</a>
+    </div>
+  </header>
+  <main class="khung">
+    <h1>Sản phẩm</h1>
+    <div class="thanh">
+      <input id="tim" placeholder="Tìm bánh kẹo..." aria-label="Tìm bánh kẹo">
+      <select id="loai" aria-label="Loại">
+        <option value="">Tất cả</option>
+        <option>Bánh</option>
+        <option>Kẹo</option>
+        <option>Sô cô la</option>
+      </select>
+    </div>
+    <p id="thongBao" role="status"></p>
+    <div id="danhSach" class="luoi"></div>
+  </main>
+  <script src="/js/chung.js"></script>
+  <script src="/js/trang-chu.js"></script>
+</body>
+</html>

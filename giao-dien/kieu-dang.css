@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; color: #3b2430; background: #fff8f5; }
+header { background: #b83262; color: #fff; }
+header .khung { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; padding: 14px 16px; }
+header a { color: #fff; text-decoration: none; }
+header .ten { font-size: 20px; font-weight: 700; margin-right: auto; }
+.khung { max-width: 1000px; margin: 0 auto; padding: 20px 16px; }
+.luoi { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.the { background: #fff; border: 1px solid #f0d9d9; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+.luoi .the { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.luoi .the button { margin-top: auto; }
+.hinh { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; background: #f7e6e6; }
+td .hinh { width: 80px; }
+.gia { color: #b83262; font-weight: 700; }
+.mo { color: #7a6069; font-size: 14px; }
+.thanh { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+label { display: block; margin-bottom: 10px; }
+input, select, textarea { width: 100%; padding: 10px; font: inherit; border: 1px solid #d9bfc4; border-radius: 8px; }
+.thanh input, .thanh select { width: auto; flex: 1 1 180px; }
+td input { width: 80px; }
+button { padding: 10px 14px; font: inherit; border: 0; border-radius: 8px; background: #b83262; color: #fff; cursor: pointer; }
+button:disabled { background: #a89a9e; cursor: not-allowed; }
+button.phu { background: #6b5860; }
+.bang { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #f0d9d9; }
+.loi { color: #b00020; }
+.qr { display: block; width: 100%; max-width: 300px; }
+[hidden] { display: none !important; }
