@@ -6,8 +6,8 @@
   "scripts": {
     "dev": "wrangler dev",
     "test": "node --test",
-    "db:local": "wrangler d1 execute banh-keo-db --local --file=database/schema.sql",
-    "db:online": "wrangler d1 execute banh-keo-db --remote --file=database/schema.sql",
+    "db:local": "wrangler d1 execute banh-keo-db --local --file=co-so-du-lieu/tao-bang.sql",
+    "db:online": "wrangler d1 execute banh-keo-db --remote --file=co-so-du-lieu/tao-bang.sql",
     "deploy": "wrangler deploy"
   },
   "devDependencies": {

@@ -1,0 +1,22 @@
+{
+  "name": "web-banh-keo",
+  "main": "may-chu/chinh.js",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./giao-dien",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/sitemap.xml"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "banh-keo-db",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "vars": {
+    "NGAN_HANG": "",
+    "SO_TAI_KHOAN": "",
+    "TEN_TAI_KHOAN": ""
+  }
+}
