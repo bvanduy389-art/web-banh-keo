@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giỏ hàng - Tiệm Bánh Kẹo</title>
+  <link rel="stylesheet" href="/kieu-dang.css">
+</head>
+<body>
+  <header>
+    <div class="khung">
+      <a class="ten" href="/">🍬 Tiệm Bánh Kẹo</a>
+      <a href="/">Sản phẩm</a>
+      <a href="/gio-hang">Giỏ hàng (<span id="soLuong">0</span>)</a>
+      <a href="/tra-cuu">Tra cứu đơn</a>
+      <a href="/quan-ly">Quản lý</a>
+    </div>
+  </header>
+  <main class="khung">
+    <h1>Giỏ hàng</h1>
+    <div id="gio" class="the bang"></div>
+    <form id="formDat" class="the">
+      <h2>Thông tin nhận hàng</h2>
+      <label>Họ tên <input name="name" required></label>
+      <label>Số điện thoại <input name="phone" inputmode="numeric" required></label>
+      <label>Địa chỉ <input name="address" required></label>
+      <label>Ghi chú <textarea name="note"></textarea></label>
+      <label>Thanh toán
+        <select name="payment">
+          <option value="cod">Tiền mặt khi nhận hàng</option>
+          <option value="chuyen_khoan">Chuyển khoản (mã QR)</option>
+        </select>
+      </label>
+      <p id="thongBao" class="loi" role="alert"></p>
+      <button>Đặt hàng</button>
+    </form>
+    <div id="ketQua" class="the" hidden></div>
+  </main>
+  <script src="/js/chung.js"></script>
+  <script src="/js/gio-hang.js"></script>
+</body>
+</html>
