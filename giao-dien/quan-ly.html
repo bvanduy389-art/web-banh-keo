@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quản lý - Tiệm Bánh Kẹo</title>
+  <link rel="stylesheet" href="/kieu-dang.css">
+</head>
+<body>
+  <header>
+    <div class="khung">
+      <a class="ten" href="/">🍬 Tiệm Bánh Kẹo</a>
+      <a href="/">Sản phẩm</a>
+      <a href="/gio-hang">Giỏ hàng (<span id="soLuong">0</span>)</a>
+      <a href="/tra-cuu">Tra cứu đơn</a>
+      <a href="/quan-ly">Quản lý</a>
+    </div>
+  </header>
+  <main class="khung">
+    <h1>Quản lý cửa hàng</h1>
+    <p id="thongBao" class="loi" role="alert"></p>
+    <form id="formDangNhap" class="the" hidden>
+      <label>Tên đăng nhập <input name="username" autocomplete="username" required></label>
+      <label>Mật khẩu <input name="password" type="password" autocomplete="current-password" required></label>
+      <button>Đăng nhập</button>
+    </form>
+    <div id="khuQuanLy" hidden>
+      <p>Xin chào <b id="ten"></b> <button id="nutThoat" class="phu">Đăng xuất</button></p>
+      <div id="chiQuanLy" hidden>
+        <div id="baoCao" class="the"></div>
+        <form id="formSanPham" class="the">
+          <h2 id="tieuDeForm">Thêm sản phẩm</h2>
+          <label>Tên <input name="name" required></label>
+          <label>Loại
+            <select name="category"><option>Bánh</option><option>Kẹo</option><option>Sô cô la</option></select>
+          </label>
+          <label>Giá (đồng) <input name="price" type="number" min="1" required></label>
+          <label>Tồn kho <input name="stock" type="number" min="0" required></label>
+          <label>Ảnh <input name="image" placeholder="/anh/ten-anh.jpg"></label>
+          <label>Mô tả <input name="description"></label>
+          <button>Lưu</button>
+          <button type="reset" class="phu">Làm lại</button>
+        </form>
+        <div class="the bang">
+          <h2>Sản phẩm</h2>
+          <table><tbody id="bangSanPham"></tbody></table>
+        </div>
+      </div>
+      <h2>Đơn hàng</h2>
+      <div id="dsDon"></div>
+    </div>
+  </main>
+  <script src="/js/chung.js"></script>
+  <script src="/js/quan-ly.js"></script>
+</body>
+</html>
